@@ -1,1 +1,49 @@
-{"settings":{"platform":"ps5"},"players":[{"url":"https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/","tag":"invest","buyPrice":665000,"qty":1,"alerts":[{"mode":"above","target":720000},{"mode":"below","target":650000}],"eaId":268889,"cardId":84154969},{"url":"https://www.fut.gg/players/264453-micky-van-de-ven/27-50596101/","tag":"watch","alerts":[{"mode":"below","target":160000}],"eaId":264453,"cardId":50596101},{"url":"https://www.fut.gg/players/270673-warren-zaire-emery/27-50602321/","tag":"watch","alerts":[{"mode":"below","target":170000}],"eaId":270673,"cardId":50602321}]}
+{
+  "settings": {
+    "platform": "ps5"
+  },
+  "players": [
+    {
+      "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
+      "tag": "invest",
+      "buyPrice": 665000,
+      "qty": 1,
+      "alerts": [
+        {
+          "mode": "above",
+          "target": 660000
+        },
+        {
+          "mode": "below",
+          "target": 580000
+        }
+      ],
+      "eaId": 268889,
+      "cardId": 84154969
+    },
+    {
+      "url": "https://www.fut.gg/players/264453-micky-van-de-ven/27-50596101/",
+      "tag": "watch",
+      "alerts": [
+        {
+          "mode": "below",
+          "target": 170000
+        }
+      ],
+      "eaId": 264453,
+      "cardId": 50596101
+    },
+    {
+      "url": "https://www.fut.gg/players/270673-warren-zaire-emery/27-50602321/",
+      "tag": "watch",
+      "alerts": [
+        {
+          "mode": "below",
+          "target": 185000
+        }
+      ],
+      "eaId": 270673,
+      "cardId": 50602321
+    }
+  ]
+}
